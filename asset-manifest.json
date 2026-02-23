@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/17ritikpatel/News-App/static/css/main.4b6ab1fc.css",
+    "main.js": "/17ritikpatel/News-App/static/js/main.faef82c0.js",
+    "static/media/nullImage.png": "/17ritikpatel/News-App/static/media/nullImage.8973ad91ff3039f96c89.png",
+    "index.html": "/17ritikpatel/News-App/index.html",
+    "static/media/ArrowIcon.svg": "/17ritikpatel/News-App/static/media/ArrowIcon.bd3ce9874d003df297a3fdbbdba9d147.svg",
+    "main.4b6ab1fc.css.map": "/17ritikpatel/News-App/static/css/main.4b6ab1fc.css.map",
+    "main.faef82c0.js.map": "/17ritikpatel/News-App/static/js/main.faef82c0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4b6ab1fc.css",
+    "static/js/main.faef82c0.js"
+  ]
+}
